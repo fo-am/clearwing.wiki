@@ -3,9 +3,6 @@
 **Session ID**: The current game ID that appears in the output, you can
 reset them by setting this to 0
 
-**Background**: The ID of the background to use from 0 to 6. Set this to -1
-(the default) for random selection.
-
 **Approach Probability/Circle Probability/Static Probability**: allows you
 to change the behaviour chance of the three types, these all default to
 0.33 for equal chance of each. [0-1]
@@ -47,3 +44,10 @@ circular path.
 "hit" around the butterfly to make it easier.
 
 **Butterfly wing size CM**: The size of the wings in centimetres.
+
+**Butterfly ambient light** [0-1] Boosts the lighting from all directions, so lights up the underside of the butterflies.
+
+**Butterfly opacity** from 0 (totally invisible) to 1 (as it was before) - this gives you a control over the overall transparency.
+
+**Moving plants** 0/1 to turn them off or on - this removes them completely.
+
